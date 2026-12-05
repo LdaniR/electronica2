@@ -1,0 +1,7 @@
+v 4
+file / "L:/electronica2/Actividad_7/src/alu.vhd" "9155bdd3787ece2630ceafeed6b520a220859bf0" "20261204235041.921":
+  entity alu at 1( 0) + 0 on 11;
+  architecture arc of alu at 31( 964) + 0 on 12;
+file / "L:/electronica2/Actividad_7/src/alu_tb.vhd" "9403fe3e150601be2f3e98eeb38b8f3bf791b8bc" "20261204235042.258":
+  entity alu_tb at 1( 0) + 0 on 13;
+  architecture arch of alu_tb at 12( 335) + 0 on 14;

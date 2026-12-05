@@ -32,7 +32,7 @@ enum Operaciones_e {
     OP_AND,
     OP_AND_ALT,             // 15
 };
-/**
+/**     Brief es una descripcion breve.
  * @brief Calcula la salida de la unidad aritmética lógica según las entradas
  * dadas
  *
