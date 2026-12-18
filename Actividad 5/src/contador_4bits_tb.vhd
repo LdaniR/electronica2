@@ -23,7 +23,7 @@ architecture tb of contador_4bits_tb is
     signal valor: std_logic_vector (3 downto 0);
 
 begin
-    DUT: entity work.contador       
+    DUT: entity work.contador        
         port map (
             reset => reset,
             hab => hab, 

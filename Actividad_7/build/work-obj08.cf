@@ -1,0 +1,19 @@
+v 4
+file / "L:/electronica2/Actividad_7/src/alu.vhd" "679487664024eb931b11ead3382e6f80faea2764" "20261217162554.149":
+  entity alu at 1( 0) + 0 on 11;
+  architecture arc of alu at 33( 981) + 0 on 12;
+file / "L:/electronica2/Actividad_7/src/alu_tb.vhd" "9403fe3e150601be2f3e98eeb38b8f3bf791b8bc" "20261217162553.903":
+  entity alu_tb at 1( 0) + 0 on 4;
+  architecture arch of alu_tb at 12( 335) + 0 on 4;
+file / "L:/electronica2/Actividad_7/src/calc_4bit.vhd" "6316c4721b6238f4f8efa43296ff356fe12bbd88" "20261217162554.347":
+  entity calc_4bit at 1( 0) + 0 on 17;
+  architecture arch of calc_4bit at 14( 250) + 0 on 18;
+file / "L:/electronica2/Actividad_7/src/detector_flancos.vhd" "47649e802379ab06b70b13c2e376221db9565b9b" "20261217162554.237":
+  entity detector at 1( 0) + 0 on 13;
+  architecture arch of detector at 15( 204) + 0 on 14;
+file / "L:/electronica2/Actividad_7/src/hex_7seg.vhd" "ee108b9c85800bd6b4a0bc003e2953e878fe2523" "20261217162554.278":
+  entity hex_7seg at 1( 0) + 0 on 15;
+  architecture arch of hex_7seg at 11( 214) + 0 on 16;
+file / "L:/electronica2/Actividad_7/src/detector_flancos_tb.vhd" "e3a32d7c88e3a1fa7c84bd91caaddd7b37094802" "20261217162553.904":
+  entity detector_tb at 1( 0) + 0 on 4;
+  architecture arch of detector_tb at 10( 117) + 0 on 4;
