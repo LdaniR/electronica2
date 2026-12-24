@@ -1,0 +1,13 @@
+v 4
+file / "L:/electronica2/Actividad 8/src/memoria_512x8.vhd" "ca287499a8fdcf67a61df7e2fc974ef5385f346f" "20261223011044.828":
+  entity memoria_512x8 at 5( 277) + 0 on 4;
+  architecture arch of memoria_512x8 at 28( 1136) + 0 on 4;
+file / "L:/electronica2/Actividad 8/src/memoria_512x8_tb.vhd" "440fe8822f9b77757ecb52113ce0a0a5a05d15c2" "20261223011044.828":
+  entity memoria_512x8_tb at 1( 0) + 0 on 4;
+  architecture arch of memoria_512x8_tb at 10( 200) + 0 on 4;
+file / "L:/electronica2/Actividad 8/src/memoria_512x32.vhd" "e07e6be6f875c004fb42a7d5cd92b26e21aac014" "20261223011045.154":
+  entity memoria_512x32 at 3( 117) + 0 on 11;
+  architecture arch of memoria_512x32 at 23( 684) + 0 on 12;
+file / "L:/electronica2/Actividad 8/src/memoria_512x32_tb.vhd" "abfd4e25805befe37359070bd7a2cf8ebac7a6f8" "20261223011045.230":
+  entity memoria_512x32_tb at 1( 0) + 0 on 13;
+  architecture arch of memoria_512x32_tb at 11( 204) + 0 on 14;

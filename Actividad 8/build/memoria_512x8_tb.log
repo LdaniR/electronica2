@@ -1,0 +1,2 @@
+L:/electronica2/Actividad 8/src/memoria_512x8_tb.vhd:65:1:@40ns:(assertion note): Error, se esperaba leer AA en la posición 200 , se obtuvo :00
+simulation finished @40ns

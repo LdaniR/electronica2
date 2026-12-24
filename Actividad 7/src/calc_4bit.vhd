@@ -93,7 +93,7 @@ BEGIN
 
 
 
-    -- LOGICA PARA EL DISPLAY (Se podia resumir en una linea)
+    -- LOGICA PARA EL DISPLAY (Se podia resumir en una linea)  (Logica secuencial)
     display <= z & salida_display(6 DOWNTO 0);
 
     pantalla : PROCESS (all)
@@ -106,7 +106,7 @@ BEGIN
     END PROCESS; -- Del display
 
 
--- Para los multiplexores (Cada multiplexor es un when/else)
+-- Para los multiplexores (Cada multiplexor es un when/else) (Logica concurrente)
 
 
 estado_sig_b <= x(3 downto 0) when flanco_5 else b;
